@@ -1,0 +1,15 @@
+C:\Users\biel0\OneDrive\Área de Trabalho\dev\Estudos\Curso- C#\Atividade de fixação- Conta Bancária\Atividade de fixação- Conta Bancária\bin\Debug\net9.0\Atividade de fixação- Conta Bancária.exe
+C:\Users\biel0\OneDrive\Área de Trabalho\dev\Estudos\Curso- C#\Atividade de fixação- Conta Bancária\Atividade de fixação- Conta Bancária\bin\Debug\net9.0\Atividade de fixação- Conta Bancária.deps.json
+C:\Users\biel0\OneDrive\Área de Trabalho\dev\Estudos\Curso- C#\Atividade de fixação- Conta Bancária\Atividade de fixação- Conta Bancária\bin\Debug\net9.0\Atividade de fixação- Conta Bancária.runtimeconfig.json
+C:\Users\biel0\OneDrive\Área de Trabalho\dev\Estudos\Curso- C#\Atividade de fixação- Conta Bancária\Atividade de fixação- Conta Bancária\bin\Debug\net9.0\Atividade de fixação- Conta Bancária.dll
+C:\Users\biel0\OneDrive\Área de Trabalho\dev\Estudos\Curso- C#\Atividade de fixação- Conta Bancária\Atividade de fixação- Conta Bancária\bin\Debug\net9.0\Atividade de fixação- Conta Bancária.pdb
+C:\Users\biel0\OneDrive\Área de Trabalho\dev\Estudos\Curso- C#\Atividade de fixação- Conta Bancária\Atividade de fixação- Conta Bancária\obj\Debug\net9.0\Atividade de fixação- Conta Bancária.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\biel0\OneDrive\Área de Trabalho\dev\Estudos\Curso- C#\Atividade de fixação- Conta Bancária\Atividade de fixação- Conta Bancária\obj\Debug\net9.0\Atividade de fixação- Conta Bancária.AssemblyInfoInputs.cache
+C:\Users\biel0\OneDrive\Área de Trabalho\dev\Estudos\Curso- C#\Atividade de fixação- Conta Bancária\Atividade de fixação- Conta Bancária\obj\Debug\net9.0\Atividade de fixação- Conta Bancária.AssemblyInfo.cs
+C:\Users\biel0\OneDrive\Área de Trabalho\dev\Estudos\Curso- C#\Atividade de fixação- Conta Bancária\Atividade de fixação- Conta Bancária\obj\Debug\net9.0\Atividade de fixação- Conta Bancária.csproj.CoreCompileInputs.cache
+C:\Users\biel0\OneDrive\Área de Trabalho\dev\Estudos\Curso- C#\Atividade de fixação- Conta Bancária\Atividade de fixação- Conta Bancária\obj\Debug\net9.0\Atividade de fixação- Conta Bancária.sourcelink.json
+C:\Users\biel0\OneDrive\Área de Trabalho\dev\Estudos\Curso- C#\Atividade de fixação- Conta Bancária\Atividade de fixação- Conta Bancária\obj\Debug\net9.0\Atividade de fixação- Conta Bancária.dll
+C:\Users\biel0\OneDrive\Área de Trabalho\dev\Estudos\Curso- C#\Atividade de fixação- Conta Bancária\Atividade de fixação- Conta Bancária\obj\Debug\net9.0\refint\Atividade de fixação- Conta Bancária.dll
+C:\Users\biel0\OneDrive\Área de Trabalho\dev\Estudos\Curso- C#\Atividade de fixação- Conta Bancária\Atividade de fixação- Conta Bancária\obj\Debug\net9.0\Atividade de fixação- Conta Bancária.pdb
+C:\Users\biel0\OneDrive\Área de Trabalho\dev\Estudos\Curso- C#\Atividade de fixação- Conta Bancária\Atividade de fixação- Conta Bancária\obj\Debug\net9.0\Atividade de fixação- Conta Bancária.genruntimeconfig.cache
+C:\Users\biel0\OneDrive\Área de Trabalho\dev\Estudos\Curso- C#\Atividade de fixação- Conta Bancária\Atividade de fixação- Conta Bancária\obj\Debug\net9.0\ref\Atividade de fixação- Conta Bancária.dll
